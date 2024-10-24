@@ -21,43 +21,12 @@
 
 # Grinding Machine - Function Tree
 
-## Main Functions of the Grinding Machine
-
-1. **Grinder**
-   - Studs
-   - Mixing
-   - Blending
-   - Sharpening
-
-2. **Safety and Control**
-   - Operator safety features
-   - Vibration control
-   - Automatic Shut off
-   - Process monitoring
-
-3. **Sensors**
-   - Weight
-   - Speed
-   - Stopping motion
-
-4. **Energy Source**
-   - Fuel
-   - Electric
-   - Solar
-   - Battery
+![image](https://github.com/user-attachments/assets/077967f0-e679-431e-b920-9c177974afa7)
 
 
 # Grinding Machine - Morphological Chart
 
-| **Serial No.** | **Subfunctions**     | **Means 1**      | **Means 2**       | **Means 3**         | **Means 4**        |
-|----------------|----------------------|------------------|-------------------|---------------------|--------------------|
-| 1              | Material of body     | Metal            | Carbon Fiber      | Plastic             | Cast Iron          |
-| 2              | User interface       | Button           | Knob              | Voice Control       | Mobile Control     |
-| 3              | Power source         | Electricity      | Solar Power       | Fuel Power          | Battery            |
-| 4              | Motor                | DC Motor         | AC Motor          | Brushless Motor     | Stepper Motor      |
-| 5              | Sensors              | Speed Sensor     | Temperature Sensor| Proximity Sensor    | Weight Sensors     |
-| 6              | Types of Grinding    | Studs            | Blending          | Centerless Grinding | Sharpening         |
-| 7              | Mechanism            | Belt and Pulley  | Gear Mechanism    | Chain Mechanism     | Cam Mechanism      |
+![Screenshot 2024-10-24 105922](https://github.com/user-attachments/assets/a1ae8846-cdc8-4d7f-9990-e02da3628fb8)
 
 
 # Grinding Machine - Concept Design
