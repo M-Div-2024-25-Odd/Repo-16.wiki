@@ -13,10 +13,10 @@ The torque is 5.145 so we need a 200rpm DC Motor
 I apologize for that. Let's go through the calculations again to make sure everything is correct:
 
 1. Given:
-   - Mass (m) = 50g = 0.05 kg
-   - Acceleration due to gravity (g) = 9.8 m/s²
-   - Radius (r) = 0.007 m
-   - Constant (c) = 1.5
+   Mass (m) = 50g = 0.05 kg
+   Acceleration due to gravity (g) = 9.8 m/s²
+   Radius (r) = 0.007 m
+   Constant (c) = 1.5
 
 2. Calculate Force (F):
    F = m * g 
@@ -25,13 +25,16 @@ I apologize for that. Let's go through the calculations again to make sure every
 
 3. Calculate Torque :
    Torque= F * r * c 
-   Torque = 0.49 * 0.007 *5 
+   Torque = 0.49 * 0.007 * 1.5 
    Torque = 0.005145 Nm
 
 4. Given RPM = 200, convert RPM to Angular Velocity :
    Angular Velocity = (N * 2* pi)/60
+
    Angular Velocity = (200 * 2* pi)/60
-   Angular Velocity = 400 * pi)/60
+
+   Angular Velocity = (400 * pi)/60
+
    Angular Velocity = 20.94 rad/s
 
 5. Calculate Power (P):
